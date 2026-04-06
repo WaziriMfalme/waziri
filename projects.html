@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects &amp; Impact – Ubuntu Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header>
+    <h1>UBUNTU</h1>
+    <p class="tagline">Changing Lives Together — One Tree At A Time</p>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" class="active" aria-current="page">Projects</a>
+    </nav>
+</header>
+
+<main id="main-content">
+
+    <!-- HERO / SPLASH IMAGE -->
+    <section class="hero" aria-label="Hero image of Uganda forest canopy">
+        <img
+            class="hero-img"
+            src="ubuntu-2.WEBP"
+            alt="Bird's eye view of tropical forest in Uganda with banana trees, illustrating the agroforestry approach"
+        >
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-text">
+            <h2>Planned Projects &amp; Expected Impact</h2>
+            <p>From pilot programs to carbon credit partnerships — here is what we are building.</p>
+        </div>
+    </section>
+
+    <!-- FUTURE INITIATIVES -->
+    <section aria-labelledby="initiatives-heading">
+        <h2 id="initiatives-heading" class="section-title">Future Initiatives</h2>
+        <div class="card-row">
+            <div class="card">
+                <h3>Phase 1 – Pilot</h3>
+                <ul>
+                    <li>Pilot agroforestry program in 3 rural districts</li>
+                    <li>Community tree nursery training sessions</li>
+                    <li>Baseline environmental data collection</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Phase 2 – Scale</h3>
+                <ul>
+                    <li>Partnerships with carbon credit certifiers (Verra, Gold Standard)</li>
+                    <li>Digital dashboard for farmer tracking and transparency</li>
+                    <li>Mobile app for farmer training and progress logging</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHOTO GALLERY (CSS Grid) -->
+    <section aria-labelledby="gallery-heading">
+        <h2 id="gallery-heading" class="section-title">Photo Gallery</h2>
+        <p>Images from Uganda's forests and communities that inspire this project.</p>
+
+        <div class="photo-gallery" role="list" aria-label="Photo gallery of Uganda landscapes">
+
+            <figure class="gallery-item" role="listitem">
+                <img
+                    src="ubuntu.jpg"
+                    alt="Green rolling hills and small village nestled in the forest, rural Uganda"
+                    loading="lazy"
+                >
+                <figcaption class="gallery-caption">Rural village surrounded by forest, Uganda</figcaption>
+            </figure>
+
+            <figure class="gallery-item" role="listitem">
+                <img
+                    src="ubuntu-2.WEBP"
+                    alt="Aerial overhead view of a lush mixed tropical forest with banana trees"
+                    loading="lazy"
+                >
+                <figcaption class="gallery-caption">Agroforestry canopy from above</figcaption>
+            </figure>
+
+            <figure class="gallery-item" role="listitem">
+                <img
+                    src="ubuntu-3.JPG"
+                    alt="Dense tree canopy viewed from above showing biodiversity"
+                    loading="lazy"
+                >
+                <figcaption class="gallery-caption">Forest biodiversity — trees to protect</figcaption>
+            </figure>
+
+            <figure class="gallery-item" role="listitem">
+                <img
+                    src="ubuntu-4.AVIF"
+                    alt="Young tree seedlings and planted trees at a community nursery in Uganda"
+                    loading="lazy"
+                >
+                <figcaption class="gallery-caption">Seedlings ready for planting</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <!-- EXPECTED BENEFITS TABLE -->
+    <section aria-labelledby="table-heading">
+        <h2 id="table-heading" class="section-title">Forest Economy — Expected Benefits</h2>
+
+        <div class="table-wrapper">
+            <table aria-describedby="table-desc">
+                <caption>Comparing land-use approaches for Ugandan smallholder farmers</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Activity</th>
+                        <th scope="col">Short-Term Income</th>
+                        <th scope="col">Long-Term Income</th>
+                        <th scope="col">Environmental Impact</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cutting trees (charcoal)</td>
+                        <td>Yes — fast cash</td>
+                        <td>No — land degraded</td>
+                        <td>Very negative</td>
+                    </tr>
+                    <tr>
+                        <td>Crop farming only</td>
+                        <td>Moderate</td>
+                        <td>Limited — soil depletes</td>
+                        <td>Moderate negative</td>
+                    </tr>
+                    <tr>
+                        <td>Agroforestry (crops + trees)</td>
+                        <td>Slow start</td>
+                        <td>Yes — sustained harvest</td>
+                        <td>Positive</td>
+                    </tr>
+                    <tr>
+                        <td>Carbon credits + agroforestry</td>
+                        <td>Slow start</td>
+                        <td>Yes — regular payments</td>
+                        <td>Very positive</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p id="table-desc" class="visually-hidden">
+            A table comparing four land use approaches across short-term income, long-term income, and environmental impact.
+        </p>
+        <p>
+            More info on carbon standards:
+            <a href="https://verra.org/" target="_blank" rel="noopener noreferrer">Verra – Verified Carbon Standard</a> and
+            <a href="https://www.goldstandard.org/" target="_blank" rel="noopener noreferrer">Gold Standard</a>.
+        </p>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section class="video-section" aria-labelledby="video-heading">
+        <h2 id="video-heading" class="section-title">Videos</h2>
+
+        <h3>Local Video: Ugandan Nature</h3>
+        <div class="video-wrapper">
+            <video controls preload="metadata" aria-label="Local video showing Ugandan nature and landscapes">
+                <source src="videos.mp4" type="video/mp4">
+                <p>Your browser does not support the video tag.
+                   <a href="videos.mp4">Download the video</a>.
+                </p>
+            </video>
+        </div>
+
+        <h3>External Video: Forest Economy</h3>
+        <div class="iframe-wrapper">
+            <iframe
+                src="https://www.youtube.com/embed/u6JSr-3rEFo"
+                title="Forest Economy – how agroforestry and carbon credits work in Uganda"
+                allowfullscreen
+                loading="lazy"
+            ></iframe>
+        </div>
+    </section>
+
+    <p id="greenMessage" aria-live="polite"></p>
+
+</main>
+
+<footer>
+    <p>© 2026 Waziri Hassan Segawaa — Ubuntu Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

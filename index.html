@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubuntu Project – Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Accessibility: skip to main content -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header>
+    <h1>UBUNTU</h1>
+    <p class="tagline">Changing Lives Together — One Tree At A Time</p>
+    <nav aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+    </nav>
+</header>
+
+<main id="main-content">
+
+    <!-- HERO / SPLASH IMAGE -->
+    <section class="hero" aria-label="Hero image of Uganda landscape">
+        <img
+            class="hero-img"
+            src="ubuntu.jpg"
+            alt="Lush green hills and forests in rural Uganda, showing the landscape the Ubuntu project aims to restore"
+        >
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-text">
+            <h2>Restoring Uganda's Forests</h2>
+            <p>Empowering farmers through agroforestry, carbon credits, and community action.</p>
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section aria-labelledby="intro-heading">
+        <h2 id="intro-heading" class="section-title">Hello, Welcome to My Page</h2>
+
+        <p class="intro-text">
+            I'm Waziri, a Computer Science student at Dalhousie University
+            dedicated to harnessing technology for positive social and environmental impact.
+        </p>
+
+        <p>
+            Growing up in Uganda, I've witnessed firsthand the devastating effects of rapid
+            deforestation — currently claiming around 27,000 hectares of natural forest annually
+            (as reported by Global Forest Watch) — driven largely by agricultural expansion,
+            charcoal production, and population pressures.
+        </p>
+
+        <p>
+            This loss not only threatens biodiversity and contributes to climate change
+            but also undermines the livelihoods of rural communities that depend on healthy ecosystems.
+        </p>
+
+        <p>
+            My long-term vision is to develop innovative, tech-enabled solutions that empower
+            smallholder farmers across Uganda to adopt sustainable agroforestry practices.
+            By integrating trees into farming systems, these farmers can restore degraded land,
+            enhance soil fertility, boost food security, and generate additional income through
+            verified carbon credits.
+        </p>
+    </section>
+
+    <!-- STATS STRIP (Flexbox) -->
+    <section aria-labelledby="stats-heading">
+        <h2 id="stats-heading" class="section-title">The Challenge in Numbers</h2>
+        <div class="stats-strip" role="list">
+            <div class="stat-item" role="listitem">
+                <span class="stat-num">27,000</span>
+                <span class="stat-label">Hectares of forest lost annually</span>
+            </div>
+            <div class="stat-item" role="listitem">
+                <span class="stat-num">3M+</span>
+                <span class="stat-label">Trees planted via similar projects</span>
+            </div>
+            <div class="stat-item" role="listitem">
+                <span class="stat-num">1,000s</span>
+                <span class="stat-label">Households receiving carbon payments</span>
+            </div>
+            <div class="stat-item" role="listitem">
+                <span class="stat-num">2026</span>
+                <span class="stat-label">Target project launch year</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEFORESTATION FACTS -->
+    <section aria-labelledby="facts-heading">
+        <h2 id="facts-heading" class="section-title">Uganda &amp; Deforestation</h2>
+        <div class="card-row">
+            <div class="card">
+                <h3>The Problem</h3>
+                <ul>
+                    <li>30,000 hectares of forest lost each year</li>
+                    <li>Main causes: farming expansion and charcoal production</li>
+                    <li>Increased drought, pests, and soil erosion</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Our Solution</h3>
+                <ul>
+                    <li>Agroforestry improves soil and boosts income</li>
+                    <li>Native tree species restore biodiversity</li>
+                    <li>Carbon credits create sustainable revenue</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOVER IMAGE -->
+    <section aria-labelledby="tree-heading">
+        <h2 id="tree-heading" class="section-title">Every Tree Counts</h2>
+        <img
+            id="treeImg"
+            class="styled-img"
+            src="ubuntu-4.AVIF"
+            alt="Tree planting in Uganda – agroforestry in action"
+            width="340"
+            tabindex="0"
+            aria-describedby="hoverDesc"
+        >
+        <p id="hoverDesc" role="status" aria-live="polite">
+            This tree helps fight climate change!
+        </p>
+        <p>
+            If you want to read more about how carbon credits actually work, visit the
+            <a href="https://www.goldstandard.org/" target="_blank" rel="noopener noreferrer">
+                Gold Standard website
+            </a>.
+        </p>
+    </section>
+
+    <!-- THEME SWITCHER -->
+    <section aria-labelledby="theme-heading">
+        <h2 id="theme-heading" class="section-title">Page Theme</h2>
+        <div class="theme-buttons" role="group" aria-label="Choose a colour theme">
+            <button data-theme="light" aria-label="Switch to light theme">Light Theme</button>
+            <button data-theme="dark"  aria-label="Switch to dark theme">Dark Theme</button>
+            <button data-theme="nature" aria-label="Switch to nature theme">Nature Theme</button>
+        </div>
+    </section>
+
+    <!-- JS message output -->
+    <p id="greenMessage" aria-live="polite"></p>
+
+    <!-- LINK TO PROJECTS -->
+    <section>
+        <h2 class="section-title">See Our Projects</h2>
+        <a href="projects.html">
+            <img
+                class="styled-img"
+                src="ubuntu-2.WEBP"
+                alt="Aerial view of trees of Uganda – link to Projects page"
+                width="460"
+            >
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Waziri Hassan Segawaa — Ubuntu Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
